@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matteo Diaz · Desarrollador Web Junior</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-text">{ MDev }</span>
+        </div>
+        <div class="location">
+          <i class="fas fa-map-marker-alt"></i>
+          La Rioja, Argentina
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-tag">👋 Hola, soy</span>
+          <h1 class="hero-title">Matteo Diaz</h1>
+          <h2 class="hero-subtitle">Desarrollador Web (Junior)</h2>
+          <p class="hero-description">
+            Tengo 17 años y estoy buscando mi primera oportunidad laboral como desarrollador. 
+            Estudio Licenciatura en Sistemas, tengo base sólida en HTML, CSS y JavaScript, 
+            y muchas ganas de aprender y crecer en un equipo profesional.
+          </p>
+          <div class="hero-buttons">
+            <a href="#proyectos" class="btn btn-primary">
+              <i class="fas fa-arrow-down"></i> Ver proyectos
+            </a>
+            <a href="https://wa.me/5493804850259" class="btn btn-outline" target="_blank">
+              <i class="fab fa-whatsapp"></i> Contactarme por WhatsApp
+            </a>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="habilidades" id="habilidades">
+      <div class="container">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="skills-grid">
+          <!-- HTML Card -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <i class="fab fa-html5"></i>
+              <h3>HTML</h3>
+            </div>
+            <p class="skill-desc">
+              Manejo lo básico: estructura semántica, etiquetas, formularios, 
+              enlaces, listas y tablas.
+            </p>
+            <div class="skill-demo">
+              <span>&lt;header&gt;</span>
+              <span>&lt;nav&gt;</span>
+              <span>&lt;form&gt;</span>
+              <span>&lt;table&gt;</span>
+            </div>
+            <div class="skill-footer">
+              <span class="badge">bien estructurado</span>
+            </div>
+          </div>
+
+          <!-- CSS Card -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <i class="fab fa-css3-alt"></i>
+              <h3>CSS</h3>
+            </div>
+            <p class="skill-desc">
+              Manejo lo básico: estilos, colores, tipografías, Flexbox, Grid 
+              y animaciones simples como las de este portfolio.
+            </p>
+            <div class="skill-demo css-demo">
+              <div class="flex-demo">
+                <div></div><div></div><div></div>
+              </div>
+              <div class="grid-demo-mini">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+              </div>
+            </div>
+            <div class="skill-footer">
+              <span class="badge">responsive</span>
+              <span class="badge">animaciones</span>
+            </div>
+          </div>
+
+          <!-- JavaScript Card -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <i class="fab fa-js"></i>
+              <h3>JavaScript</h3>
+            </div>
+            <p class="skill-desc">
+              Manejo lo básico: variables, funciones, eventos, condicionales, 
+              bucles, manipulación del DOM y lógica de aplicaciones.
+            </p>
+            <div class="skill-demo js-demo">
+              <span class="code-snip">let contador = 0;</span>
+              <span class="code-snip">function sumar() { }</span>
+              <span class="code-snip">if/else</span>
+              <span class="code-snip">for()</span>
+              <span class="code-snip">addEventListener</span>
+            </div>
+            <div class="skill-footer">
+              <span class="badge">en aprendizaje continuo</span>
+            </div>
+          </div>
+        </div>
+        <div class="skills-message">
+          <p>Estoy listo para trabajar y aprender en un entorno real.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proyectos" id="proyectos">
+      <div class="container">
+        <h2 class="section-title">Proyectos</h2>
+        <div class="proyectos-grid">
+          <!-- Proyecto 1: Sistema de Turnos -->
+          <div class="proyecto-card">
+            <div class="proyecto-img">
+              <i class="fas fa-calendar-check"></i>
+            </div>
+            <h3>Sistema de Turnos</h3>
+            <p class="proyecto-desc">
+              Sistema web para gestión de turnos de peluquería. Permite reservar, cancelar 
+              y administrar horarios. Incluye panel simple para ver turnos del día.
+            </p>
+            <div class="proyecto-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="proyecto-buttons">
+              <a href="https://starbnails.onrender.com" target="_blank" class="btn-small" onclick="return true;">Ver proyecto</a>
+              </a>
+            </div>
+          </div>
+
+          <!-- Proyecto 2: Sistema de Gastos (Electron) -->
+          <div class="proyecto-card">
+            <div class="proyecto-img">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Sistema de Gastos · Desktop</h3>
+            <p class="proyecto-desc">
+              Aplicación de escritorio hecha con Electron, HTML, CSS y JavaScript puro. 
+              Permite registrar ingresos, gastos y ver el balance mensual. Mi primera app desktop.
+            </p>
+            <div class="proyecto-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Electron</span>
+            </div>
+            <div class="proyecto-buttons">
+              <a href="https://drive.google.com/file/d/1IsoD4XiN5mPeS5BXoVpmKaPe99f-s7jJ/view?usp=sharing" target="_blank" class="btn-small" onclick="return true;">Ver proyecto</a>
+              </a>
+            </div>
+          </div>
+
+          <!-- Proyecto 3: Página de Ventas con Catálogo -->
+          <div class="proyecto-card">
+            <div class="proyecto-img">
+              <i class="fas fa-store"></i>
+            </div>
+            <h3>Catálogo de Ventas</h3>
+            <p class="proyecto-desc">
+              Tienda online con catálogo de productos, filtros por categoría, 
+              carrito de compras y cálculo de total.
+            </p>
+            <div class="proyecto-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="proyecto-buttons">
+              <a href="https://ambarjoyas.onrender.com" class="btn-small" target="_blank" onclick="return true;">Ver proyecto</a>
+              </a>
+            </div>
+          </div>
+
+          <!-- Proyecto 4: Sistema para Gimnasios -->
+          <div class="proyecto-card">
+            <div class="proyecto-img">
+              <i class="fas fa-dumbbell"></i>
+            </div>
+            <h3>Sistema para Gimnasios</h3>
+            <p class="proyecto-desc">
+              ⚠️ Proyecto en desarrollo. Sistema completo para administración de gimnasios: 
+              socios, cuotas, asistencias y reportes. Construido con HTML, CSS y JS.
+            </p>
+            <div class="proyecto-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="proyecto-buttons">
+              <a href="#" class="btn-small4" onclick="return false;">No disponible.</a>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Enlaces a GitHub y LinkedIn -->
+        <div class="proyectos-footer">
+          <a href="https://github.com/matteo729" class="social-link" target="_blank">
+            <i class="fab fa-github"></i> github.com/matteo729
+          </a>
+          <a href="https://www.linkedin.com/in/matteo-de-la-fuente-diaz-7975523b0" class="social-link" target="_blank">
+            <i class="fab fa-linkedin"></i> Matteo De La Fuente Diaz
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre-mi" id="sobre-mi">
+      <div class="container">
+        <h2 class="section-title">Sobre mí</h2>
+        <div class="sobre-mi-content">
+          <div class="sobre-mi-texto">
+            <p>
+              Tengo 17 años y estoy en <span class="highlight">primer año de la Licenciatura en Sistemas</span>. 
+              Arranqué a programar hace un año y medio, más que nada por curiosidad, 
+              y terminé re enganchado. Me gusta sentarme a resolver problemas y ver 
+              cómo algo que armás funciona y le sirve a alguien.
+            </p>
+            <p>
+              Soy de La Rioja, Argentina. Arranqué la facultad este año y mientras tanto 
+              sigo aprendiendo por mi cuenta. Hice algunos proyectos como los que ves acá, 
+              y ahora quiero dar el paso: <span class="highlight">conseguir mi primer trabajo</span> en un equipo 
+              donde pueda seguir aprendiendo de verdad.
+            </p>
+            <p>
+              No me da vergüenza preguntar, me banco los errores y cada día trato de 
+              escribir mejor código. Sé que me falta mucho, pero también sé que 
+              <span class="highlight">tengo muchas ganas</span> y eso no se enseña.
+            </p>
+            <p class="frase-compromiso">
+              "No vengo con años de experiencia, vengo con hambre de aprender."
+            </p>
+          </div>
+          <div class="sobre-mi-card">
+            <div class="card-inner">
+              <i class="fas fa-bolt"></i>
+              <h3>Constancia</h3>
+              <p>Programo todos los días, aunque sea un rato. Me gusta mejorar un poco cada día.</p>
+            </div>
+            <div class="card-inner">
+              <i class="fas fa-users"></i>
+              <h3>Trabajo en equipo</h3>
+              <p>Me adapto rápido, me gusta escuchar ideas y aprender de los que saben más.</p>
+            </div>
+            <div class="card-inner">
+              <i class="fas fa-graduation-cap"></i>
+              <h3>Universidad</h3>
+              <p>1er año · Licenciatura en Sistemas. Lo combino con proyectos propios y cursos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <div class="container">
+        <div class="contacto-card">
+          <h2 class="contacto-title">¿Buscás un desarrollador junior?</h2>
+          <p class="contacto-mensaje">
+            Si estás buscando alguien con ganas de trabajar, aprender y crecer 
+            en un equipo profesional, mandame un mensaje.
+          </p>
+          <div class="whatsapp-block">
+            <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-number">+54 9 3804 850259</span>
+          </div>
+          <a href="https://wa.me/5493804850259?text=Hola%20Matteo,%20vimos%20tu%20portfolio%20y%20queremos%20contactarte%20para%20una%20oportunidad%20laboral." class="btn btn-primary btn-large" target="_blank">
+            <i class="fab fa-whatsapp"></i> Enviar mensaje
+          </a>
+          <p class="small-note">Respondo rápido · Tengo disponibilidad</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-name">Matteo Diaz · 17 años · Estudiante de Lic. en Sistemas · 2025</div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
